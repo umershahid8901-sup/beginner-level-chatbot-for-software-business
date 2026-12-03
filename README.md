@@ -1,56 +1,61 @@
-# Beginner-Level Chatbot for Software Business
+# 🤖 Beginner-Level Chatbot for Software Business (Python Only)
 
-A beginner-friendly, rule-based FAQ chatbot written in Python. It answers common questions from visitors and potential clients of a software business using a small JSON knowledge base.
+## 📌 Project Overview  
+This project demonstrates a **rule-based chatbot built in Python** to handle frequently asked questions (FAQs) for a software company.  
 
-## Features
+The chatbot answers repetitive queries like:  
+- “What services do you offer?”  
+- “How much does a mobile app cost?”  
+- “How do I get started with a project?”  
 
-- Answers questions about services, pricing, project timelines, technologies, maintenance, industries, NDAs, and contact details.
-- Stores FAQ content separately in `faq.json`.
-- Uses simple keyword matching and a fallback response.
-- Runs locally in the terminal; no external packages or API keys are required.
+It helps save time by automating customer support for **first-time visitors and potential clients**.  
 
-## Tech stack
+---
 
-- Python 3
-- JSON
-- Python standard library
+## 🎯 Features  
+✔️ Responds to common software business FAQs  
+✔️ Uses **JSON dataset** for storing questions and answers  
+✔️ Built with simple **if-else and keyword matching logic**  
+✔️ Provides **fallback messages** when input is unclear  
+✔️ Runs directly in the **terminal/console**  
 
-## Project structure
+---
 
-```text
-beginner-level-chatbot-for-software-business/
-├── chatbot.py
-├── faq.json
-├── README.md
-├── LICENSE
-└── .gitignore
-```
+## 🛠️ Technologies Used  
+- **Python 3**  
+- **JSON** (for FAQ dataset)  
 
-## Run locally
+---
 
-```bash
-git clone https://github.com/umershahid8901-sup/beginner-level-chatbot-for-software-business.git
-cd beginner-level-chatbot-for-software-business
+## 🚀 How to Run  
+1. Clone this repository:  
+   ```bash
+   git clone https://github.com/shehreyarnawaz0/Beginner-Level-Chatbot-for-Software-Business
+   cd software-chatbot
+Run the chatbot:
+
+
 python chatbot.py
-```
+Start chatting! Type exit to quit the chatbot.
 
-Ask a question such as `What services do you offer?` or `How long does a project take?`. Type `exit` to end the conversation.
+📂 Project Structure
+bash
+Copy
+Edit
+📁 software-chatbot
+ ┣ 📜 chatbot.py   # Main chatbot program
+ ┣ 📜 faq.json     # Frequently asked questions dataset
+ ┗ 📜 README.md    # Documentation
+⚖️ Legal & Ethical Notes
+This chatbot is for educational/demo purposes only
 
-## How it works
+Uses only dummy FAQ data
 
-1. Loads question-and-answer pairs from `faq.json`.
-2. Converts the user's message to lowercase.
-3. Checks whether words from a stored FAQ question appear in the message.
-4. Returns the associated answer or a fallback message.
+Does not collect or store personal user information
 
-## Customize
+🌟 Future Improvements
+🔹 Add Natural Language Processing (NLP) for better understanding
+🔹 Deploy on a web interface or messaging platform
+🔹 Improve dataset with more FAQs
 
-Add or edit question-and-answer pairs in `faq.json`. Keep the JSON syntax valid.
-
-## Limitations
-
-This is an educational keyword-matching chatbot, not a machine-learning or generative-AI system. It does not understand context or remember previous messages, and a keyword match may not always reflect the user's intent. The contact details in the sample FAQ are project data and should be updated before real-world use.
-
-## License
-
-Distributed under the MIT License. See [LICENSE](LICENSE).
+#Python #Chatbot #SoftwareBusiness #FAQAutomation #AIProjects #RuleBasedBot #CodingJourney #OpenSource #LearningByDoing
